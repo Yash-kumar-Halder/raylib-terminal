@@ -9,15 +9,11 @@ const main = () => {
       title: "Raylib",
       FPS: 20,
     },
-    // prompts: [
-    //   { command: "yash \n halder", output: "" },
-    //   // { command: "Subha \n Das", output: "" },
-    // ],
     tabs: [
       {
-        prompts: [
-          { command: "", output: "", path: null, isLoadingPath: false },
-        ],
+        cwd: null,
+        input: "",
+        entries: [{ command: "", output: "", cwd: null, isLoadingPath: false }],
       },
     ],
 
