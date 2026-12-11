@@ -7,7 +7,7 @@ const main = () => {
       width: 1600,
       height: 900,
       title: "Raylib",
-      FPS: 20,
+      FPS: 60,
     },
     tabs: [
       {
@@ -18,6 +18,9 @@ const main = () => {
     ],
 
     activeTab: 0,
+    timer: 0,
+    delay: 0.04,
+    animationFrame: 0,
   };
   initWindow(world.window);
   world.font = r.LoadFont("./assets/RobotoMono-VariableFont_wght.ttf");
